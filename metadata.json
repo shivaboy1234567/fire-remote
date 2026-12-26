@@ -1,0 +1,7 @@
+{
+  "name": "Fire Remote",
+  "description": "A Windows-first mouse, keyboard, and remote controller for Amazon Fire TV Stick with dual discovery and local bridge support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
